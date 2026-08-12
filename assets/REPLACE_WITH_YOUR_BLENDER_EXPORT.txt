@@ -1,0 +1,22 @@
+The included chair.obj is ONLY a small placeholder so you can test that:
+
+- OBJ importing works
+- wireframe rendering works
+- translation works
+- rotation works
+- scaling works
+- rotation stays in place
+
+Before submission, replace:
+
+    assets/chair.obj
+
+with the OBJ exported from YOUR Blender chair.
+
+Recommended Blender OBJ export checklist:
+- Apply Scale in Blender first.
+- Export Wavefront OBJ.
+- Apply modifiers.
+- Triangulate if your Blender/export version offers the option.
+- Keep the chair as the model you actually created for the assignment.
+- After replacement, rebuild and run the OpenGL program again.
